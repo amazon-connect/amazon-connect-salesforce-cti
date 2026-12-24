@@ -17,9 +17,7 @@ This panel is disabled by default. You can enable it by adding `FEATURE_RECORDIN
 
 ## Setup
 
-First, create an IAM user and give it the managed policy `AmazonConnect_FullAccess`. (Make sure to create this in the same AWS account as the one that owns your Connect instance.)
-
-<img src={useBaseUrl('/img/shared/ccp-overlay-7-iam.png')} />
+First, create an IAM user and attach a policy that allows only the Amazon Connect actions that the CTI Adapter calls. Do not attach `AmazonConnect_FullAccess`. For an example policy, see [Identity-based policy examples](/docs/lightning/security/01-security#identity-based-policy-examples). (Make sure to create this in the same AWS account as the one that owns your Connect instance.)
 
 Copy the access key and secret of this user (from the "Security credentials" tab.) Next, go to your Salesforce instance Setup section. Search for Named Credentials in the left sidebar, and create a new credential named `AmazonConnectAPI`. (The name and the label should be identical.)
 

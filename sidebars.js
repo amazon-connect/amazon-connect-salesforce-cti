@@ -45,6 +45,7 @@ module.exports = {
         'lightning/salesforce-lambdas/07-client-credentials-migration',
       ],
     },
+    'lightning/security/01-security',
     {
       Appendices: [
         {
@@ -107,6 +108,7 @@ module.exports = {
         'classic/salesforce-lambdas/01-contact-flow-salesforce-lambdas',
       ],
     },
+    'classic/security/01-security',
     {
       Appendices: [
         'classic/appendices/appendix-a-cti-flow-sources-and-events/01-cti-flow-sources-and-events',

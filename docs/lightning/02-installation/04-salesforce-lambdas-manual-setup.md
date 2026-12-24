@@ -215,6 +215,9 @@ If you use an External Client App, the Lambda functions use the client credentia
     **NOTE:** You\'re advised to use a full Salesforce License for the
     user to be able to set the below permissions and have full access to
     avoid any other errors.
+    **NOTE:** After you test your contact flows, you can remove from this
+    profile the access to objects that your flows do not use. See
+    [Security best practices](/docs/lightning/security/01-security#preventative).
 
 <img src={useBaseUrl('/img/lightning/image67.png')} />
 
