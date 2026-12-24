@@ -49,16 +49,6 @@ Version v5.29 also has these changes:
 
 For the rules of each operation, see [Salesforce Lookup](/docs/classic/salesforce-lambdas/01-contact-flow-salesforce-lambdas#salesforce-lookup) and [Salesforce search](/docs/classic/salesforce-lambdas/01-contact-flow-salesforce-lambdas#salesforce-search).
 
-### Recording Controls IAM user
-
-Earlier versions of the [Recording Controls](/docs/classic/cti-adapter/11-recording-controls) setup told you to attach the `AmazonConnect_FullAccess` managed policy to the IAM user behind the `AmazonConnectAPI` Named Credential. That policy gives more access than the CTI Adapter needs. If you followed those steps, replace it:
-
-1. Create a policy that allows only the Amazon Connect actions that the CTI Adapter calls. See the example in [Identity-based policy examples](/docs/lightning/security/01-security#identity-based-policy-examples).
-2. Attach the new policy to the IAM user, and detach `AmazonConnect_FullAccess`.
-3. Test Recording Controls and the **Update Contact Attributes** CTI Flow block.
-
-If you use Global Resiliency, do the same for the IAM user of each replica Named Credential.
-
 ### Google Chrome third-party cookies support
 
 The CTI Adapter v5.21 now provides support for third party cookies (see [Amazon Connect third party cookie documentation](https://docs.aws.amazon.com/connect/latest/adminguide/admin-3pcookies.html)). After you upgrade to the latest version of the CTI Adapter (v5.21+), agents will be prompted to allow third-party cookies from Amazon Connect: 
